@@ -1,0 +1,4 @@
+# Test runner only. The application itself has no third-party dependencies;
+# the test suite is stdlib-unittest based and also runs without pytest via
+# the local shim in pytest/ (see README).
+pytest>=8
